@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz

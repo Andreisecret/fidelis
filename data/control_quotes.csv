@@ -1,0 +1,13 @@
+symbol,quote_time,bid,ask,bid_size,ask_size,source_url
+R2706AE,2026-11-27T18:00:00+02:00,100.1000,100.7999,50,32,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R2706AE
+R3006AE,2026-11-27T18:00:00+02:00,100.2101,100.8000,10,146,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R3006AE
+R3206AE,2026-11-27T18:00:00+02:00,100.5200,100.6400,137,2,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R3206AE
+R3006A,2026-11-27T18:00:00+02:00,97.5110,99.9900,5,5,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R3006A
+R3606A,2026-11-27T18:00:00+02:00,99.0220,99.8900,5,2,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R3606A
+R2906AE,2026-11-27T18:00:00+02:00,97.2999,97.5000,37,118,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R2906AE
+R3106AE,2026-11-27T18:00:00+02:00,95.0501,100.3990,1,9,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R3106AE
+R3605AE,2026-11-27T18:00:00+02:00,97.3701,98.3000,10,27,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R3605AE
+R2704A,2026-11-27T18:00:00+02:00,100.1500,100.2000,278,50,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R2704A
+R2612A,2026-11-27T18:00:00+02:00,99.9100,100.0698,105,1,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R2612A
+R2612BE,2026-11-27T18:00:00+02:00,99.8001,100.0000,10,20,https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R2612BE
+R2805C,2026-11-27T18:00:00+02:00,98.1742,98.8426,274,66,https://bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=R2805C

@@ -1,0 +1,13 @@
+{
+  "n_pairs": 15,
+  "n_pairs_both": 0,
+  "mean_paired_change_bps": null,
+  "median_paired_change_bps": null,
+  "loo_mean_low_bps": null,
+  "loo_mean_high_bps": null,
+  "sign_test_n": 0,
+  "sign_test_p": null,
+  "median_ci95_low_bps": null,
+  "median_ci95_high_bps": null,
+  "median_ci95_coverage": null
+}

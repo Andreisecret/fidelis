@@ -1,0 +1,19 @@
+{
+  "n_pairs": 15,
+  "n_pairs_both": 11,
+  "n_offer_months": 8,
+  "mean_paired_change_bps": -62.91530162061251,
+  "constant_coupon_count_change_bps": -62.07644509413977,
+  "constant_coupon_count_pairs": 11,
+  "alternative_mean_paired_change_bps": -62.4992534641535,
+  "bootstrap_pair_low_bps": -109.02587602100195,
+  "bootstrap_pair_high_bps": -20.29981592079573,
+  "monotone_mean_paired_change_bps": -62.81499461392543,
+  "n_negative_forward": 104,
+  "worst_forward_pct": -47.196988426531675,
+  "median_paired_change_bps": -16.462969882703312,
+  "loo_pair_low_bps": -71.72270052035867,
+  "loo_pair_high_bps": -49.49216322609766,
+  "loo_offer_low_bps": -72.6669716798038,
+  "loo_offer_high_bps": -49.49216322609765
+}

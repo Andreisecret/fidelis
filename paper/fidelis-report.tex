@@ -1,0 +1,215 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=21mm,bottom=22mm,left=25mm,right=25mm]{geometry}
+\usepackage{amsmath,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The FIDELIS donor coupon},pdfsubject={Relative pricing of matched Romanian government bonds},pdfauthor={}}
+\graphicspath{{../outputs/figures/}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\emergencystretch}{1.2em}
+\raggedbottom
+\newcommand{\pairplot}[2]{%
+  \par\smallskip\noindent\begin{minipage}{\linewidth}
+    \centering\includegraphics[width=0.96\linewidth]{#1.png}\par
+    \small #2\par
+  \end{minipage}\par}
+
+\begin{document}
+
+{\small Bucharest Stock Exchange \hfill 1 December 2026\par}
+\vspace{6mm}
+{\LARGE\bfseries The FIDELIS donor coupon\par}
+\vspace{1mm}
+{\large Relative pricing of matched Romanian government bonds\par}
+\vspace{4mm}
+
+In June 2025 the Romanian Ministry of Finance issued two bonds due on
+19 June 2027. For every 100 lei of principal, the ordinary tranche carried an
+annual coupon of 7.35 lei. The tranche reserved for blood donors at issuance
+promised 8.35 lei on the same dates. Once the bonds listed, a holder of the
+ordinary tranche could buy those two extra lei by switching into the donor
+bond. The price of that switch varied with the orders on both books.
+
+The exchange recorded 47 trades in the ordinary bond and 178 in the donor
+bond over their first seven sessions. Their average clean prices were 100.56
+and 100.70. The observed premium of \textbf{0.14 lei} compares with a model
+value of \textbf{1.76 lei} for settlement on 27 June, based on seven other
+government bonds. The two
+reported averages combine trades made at different times
+(\href{https://m.bvb.ro/info/Rapoarte/Lunare/IUNIE2025.pdf#page=22}{BVB monthly bulletin, p.~22}).
+
+\pairplot{2025-06-RON}{Figure 1. June 2025 RON issue. The upper panel compares clean premiums.
+The lower panel shows dirty premiums and the after-fee switch thresholds at the November 2026 close.}
+
+Across 11 issue pairs with prices in both periods, the absolute pricing gap
+was smaller in later full months for nine pairs. The average decline was
+62.9 basis points of face value and the median decline was 16.5. The closing
+books show how much a holder would have paid at the displayed prices.
+The available observations do not establish how often such a switch could
+have been executed during a session.
+
+\clearpage
+\section*{1\quad Valuing the extra coupons}
+
+The sample contains 15 pairs from ten selected FIDELIS offers. Within each
+pair, the issuer, currency, face value, maturity, coupon dates and record
+dates coincide. Each donor bond pays one extra leu or euro per year on a face
+value of 100. The security master covers 74 issues and 319 scheduled
+payments. The contractual terms for the
+\href{https://www.bvb.ro/Offers/Gbonds/GovRomaniaIPO_GBonds_2025_June.aspx}{June 2025}
+and \href{https://www.bvb.ro/offers/gbonds/GovRomaniaIPO_GBonds_2026_June.aspx}{June 2026}
+offers give the dates, rates and donor designations used in the opening example and its two replications.
+
+At settlement \(s\), let \(r_i\) be the record date, \(t_i\) the payment
+date, \(\Delta C_i\) the extra coupon and \(D(s,t_i)\) the discount factor
+in the issue currency. The principal payments cancel. The value of the
+remaining extra coupons, expressed first as a dirty premium and then as a
+clean premium, is
+\begin{align*}
+ V_{\mathrm{dirty}}(s) &= \sum_{i:\,s\le r_i}\Delta C_i\,D(s,t_i),\\
+ V_{\mathrm{clean}}(s) &= V_{\mathrm{dirty}}(s)
+                      -\bigl(\mathrm{AI}_{D}(s)-\mathrm{AI}_{O}(s)\bigr).
+\end{align*}
+Here \(\mathrm{AI}_{D}\) and \(\mathrm{AI}_{O}\) are accrued interest on the
+donor and ordinary bonds. Accrual follows the actual days in each contractual
+coupon period. Trades settle at T+2 using the currency's settlement calendar.
+The study omits the suspension near maturity and screens out sessions through
+coupon payment when settlement would fall after the record date.
+The \href{https://bvb.ro/info/Fidelis_2026_June/OMF\%20Prospect\%20de\%20Baza_Martie\%202026.pdf}{base prospectus}
+and \href{https://www.bvb.ro/juridic/files/RO_Cod\%20BVB\%20-\%20PRP_24082026_clean.pdf#page=148}{BVB market code (chapter XI)}
+set the relevant payment and trading rules.
+
+\subsection*{Discount rates}
+Each fit uses other Romanian sovereign bonds in the same currency. Both
+target legs and all other donor tranches are excluded. The primary curve
+fits dirty benchmark prices, interpolates linearly in log discount factors
+between maturities and holds the last spot rate constant beyond the final
+maturity. A second fit uses one flat rate equal to the median continuously
+compounded yield of the controls.
+
+Sparse trading can make nearby benchmark maturities look inconsistent.
+In 104 of the 130 monthly fits, at least one implied forward rate was
+negative. The lowest annualized forward was \(-47.2\%\). A third fit pools
+adjacent log discount factors, with equal weight per maturity, until discount
+factors are nonincreasing. Relative to the primary curve, the flat-yield
+check moved the monthly fair premium by a median of 0.004 per bond and a
+maximum of 0.257.
+
+\subsection*{Price observations}
+BVB's 21 monthly bulletins, from February 2025 through October 2026,
+provide average clean prices and trade counts. A monthly mark uses the
+middle eligible session and controls priced from the same bulletin. It
+therefore uses information that became available after that session.
+The daily archive covers trades on 21 of 444 study sessions. Only eight
+pair-days have trades on both legs and independent same-day controls, all
+on 27 November 2026. No pair supports a daily before-and-after comparison.
+
+\clearpage
+\section*{2\quad At listing and afterwards}
+
+For each month, subtract the model clean premium from the difference between
+the donor's and ordinary bond's reported mean clean prices. Table~1 measures
+the absolute value of this residual. One basis point (bp) is 0.01 lei or euro
+per bond. The listing column uses the part of the listing month when both
+bonds traded on the exchange. The later column averages the full calendar
+months starting at least one month after listing. It omits the partial
+redemption month and the month straddling the one-month anniversary.
+
+\begin{center}\small
+\textbf{Table 1.} Monthly absolute deviations from model value\par\smallskip
+\input{tables/monthly_windows}
+\end{center}
+
+The mean gives each of the 11 complete pairs equal weight. The largest
+decline, 197.1 bp, was in the December 2025 RON pair. The July 2025 EUR and
+May 2026 RON pairs had larger deviations in later months. Both alternative
+curves give a mean decline close to the primary estimate. Limiting the later
+window to observations before the first coupon record date keeps the number
+of remaining coupons fixed.
+
+\begin{center}\small
+\textbf{Table 2.} Changes in the absolute gap, later minus listing\par\smallskip
+\input{tables/sensitivity}
+\end{center}
+
+The bootstrap resamples whole issue pairs 20,000 times. Its interval describes
+variation within this selected sample. Pairs from one offer can share market
+conditions. Differences in trading dates, liquidity and remaining maturity
+also affect the estimated changes.
+
+\clearpage
+\section*{3\quad The cost of switching}
+
+Let \(A_D,B_D\) be the donor bond's dirty ask and bid, and \(A_O,B_O\) the
+ordinary bond's. Assume a fee \(f=0.001\) on the dirty consideration of
+each leg, consistent with the
+\href{https://tradeville.ro/tranzactionare/comisioane-tradeville}{TradeVille FIDELIS fee schedule}
+for these issues. The upper threshold \(U\) is the cost of buying the donor
+bond and selling the ordinary one. The lower threshold \(L\) is the net
+premium received on the reverse switch. In each case the two legs pay fees.
+\begin{align*}
+ U &= A_D-B_O+f(A_D+B_O),\\
+ L &= B_D-A_O-f(B_D+A_O).
+\end{align*}
+A donor purchase has a positive model edge if \(V_{\mathrm{dirty}}>U\).
+Selling the donor has a positive model edge if \(V_{\mathrm{dirty}}<L\).
+Each exchange is one for one, up to the smaller displayed quantity on its two legs.
+
+\begin{center}\small
+\textbf{Table 3.} Closing books at 18:00 Bucharest time, 27 November 2026\par\smallskip
+\input{tables/closing_books}
+\end{center}
+
+For the November EUR pair, the dirty donor ask was 101.196 and the ordinary
+bid was 100.520. Fees added 0.202, bringing the switch cost to 0.877 EUR.
+The primary curve valued the extra coupons at 2.738 EUR, an edge of 1.860 EUR
+per bond for the five bonds displayed. At the same close, both curves also
+favoured buying the November RON donor bond, with depth for four bonds.
+For the June 2026 EUR pair, the buy threshold of 7.64 EUR lay between the
+primary estimate of 7.49 and the flat-yield estimate of 7.85.
+
+The \href{https://www.bvb.ro/FinancialInstruments/Markets/Bonds}{BVB market table}
+and instrument pages distinguish the timestamp of a quote from the timestamp
+of the last trade. The sample contains a closing book for each of the 14
+then-outstanding pairs and a 6 February 2026 closing book for the retired
+pair. None is a synchronized in-session observation with a fitted curve.
+Orders can change before the next open or between the two legs.
+
+\clearpage
+\section*{Appendix\quad Prices by issue pair}
+
+Figure 1 shows the June 2025 RON pair. The following charts cover the other
+14 pairs. Upper panels use monthly clean prices when available. Session
+markers use dirty prices. The vertical bar joins the two after-fee switch
+thresholds at the time shown. A day's last trades on opposite legs can be
+hours apart. Coupon rates below each chart are annual.
+
+\pairplot{2025-02-RON}{February 2025, RON. Ordinary coupon 6.95\%, donor coupon 7.95\%.}
+\vfill
+\pairplot{2025-07-EUR}{July 2025, EUR. Ordinary coupon 3.40\%, donor coupon 4.40\%.}
+\clearpage
+\pairplot{2025-07-RON}{July 2025, RON. Ordinary coupon 7.25\%, donor coupon 8.25\%.}
+\vfill
+\pairplot{2025-08-EUR}{August 2025, EUR. Ordinary coupon 3.10\%, donor coupon 4.10\%.}
+\clearpage
+\pairplot{2025-08-RON}{August 2025, RON. Ordinary coupon 7.20\%, donor coupon 8.20\%.}
+\vfill
+\pairplot{2025-12-RON}{December 2025, RON. Ordinary coupon 6.55\%, donor coupon 7.55\%.}
+\clearpage
+\pairplot{2026-04-RON}{April 2026, RON. Ordinary coupon 6.60\%, donor coupon 7.60\%.}
+\vfill
+\pairplot{2026-05-RON}{May 2026, RON. Ordinary coupon 6.40\%, donor coupon 7.40\%.}
+\clearpage
+\pairplot{2026-06-EUR}{June 2026, EUR. Ordinary coupon 5.80\%, donor coupon 6.80\%.}
+\vfill
+\pairplot{2026-06-RON}{June 2026, RON. Ordinary coupon 6.35\%, donor coupon 7.35\%.}
+\clearpage
+\pairplot{2026-09-EUR}{September 2026, EUR. Ordinary coupon 4.00\%, donor coupon 5.00\%.}
+\vfill
+\pairplot{2026-09-RON}{September 2026, RON. Ordinary coupon 6.30\%, donor coupon 7.30\%.}
+\clearpage
+\pairplot{2026-11-EUR}{November 2026, EUR. Ordinary coupon 4.50\%, donor coupon 5.50\%.}
+\vspace{12mm}
+\pairplot{2026-11-RON}{November 2026, RON. Ordinary coupon 6.60\%, donor coupon 7.60\%.}
+
+\end{document}
